@@ -25,7 +25,7 @@ CATEGORY_TREE_CSV = DATA_RAW / "category_tree.csv"
 SESSION_GAP_MINUTES = 30            # ngưỡng ngắt phiên (phút)
 MIN_SESSION_LENGTH = 2              # session phải có ít nhất 2 event
 MIN_ITEM_INTERACTIONS = 5           # item ít tương tác sẽ bị lọc
-MIN_VISITOR_INTERACTIONS = 3        # visitor ít tương tác sẽ bị lọc (tùy chọn)
+MIN_VISITOR_INTERACTIONS = 0        # visitor ít tương tác sẽ bị lọc (tùy chọn; 0 = tắt, giữ đặc trưng session ngắn)
 
 # Chia tập theo thời gian (B4): 7 ngày cuối = test, 7 ngày trước đó = validation
 TEST_DAYS = 7
