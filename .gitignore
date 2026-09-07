@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/raw/
+data/_instacart_unused/
+data/processed/
+models_artifacts/
+node_modules/
+frontend/dist/
+*.parquet
+*.pkl
+*.pt
+.DS_Store
+Thumbs.db
