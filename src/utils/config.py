@@ -41,10 +41,12 @@ GRU_EMBEDDING_DIM = 128
 GRU_HIDDEN_DIM = 100
 GRU_N_LAYERS = 1
 GRU_EPOCHS = 10
-GRU_BATCH_SIZE = 128
+GRU_BATCH_SIZE = 512
 GRU_LEARNING_RATE = 0.001
 GRU_DROPOUT = 0.3
 GRU_MAX_TRAIN_SESSIONS = 300_000    # giới hạn số session train khi chạy CPU
+GRU_NEG_SAMPLES = 2048              # số mẫu âm cho sampled softmax
+GRU_MAX_SEQ = 50                    # cắt session dài về 50 item
 
 # --------------------------------------------------------- Đánh giá (B9)
 EVAL_K = [5, 10, 20]
