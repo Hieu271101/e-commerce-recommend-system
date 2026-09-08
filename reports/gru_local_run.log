@@ -1,0 +1,84 @@
+[GRU4Rec] device=cpu epochs=10 max_sessions=300000 batch=512 neg=2048
+[GRU4Rec] train items (softmax): 69,925
+[GRU4Rec] 220,213 session -> 220,213 pairs (3s)
+  epoch 1 | step 0/431 | loss 7.654
+  epoch 1 | step 86/431 | loss 7.604
+  epoch 1 | step 172/431 | loss 7.574
+  epoch 1 | step 258/431 | loss 7.495
+  epoch 1 | step 344/431 | loss 7.407
+  epoch 1 | step 430/431 | loss 7.328
+epoch 1/10 | loss 7.5084 | MRR@20 0.0251 | Recall@20 0.0600 | 737s
+  -> best moi tai epoch 1 (MRR@20=0.0251)
+  epoch 2 | step 0/431 | loss 7.172
+  epoch 2 | step 86/431 | loss 6.964
+  epoch 2 | step 172/431 | loss 7.032
+  epoch 2 | step 258/431 | loss 6.682
+  epoch 2 | step 344/431 | loss 6.669
+  epoch 2 | step 430/431 | loss 6.776
+epoch 2/10 | loss 6.8039 | MRR@20 0.0545 | Recall@20 0.1170 | 671s
+  -> best moi tai epoch 2 (MRR@20=0.0545)
+  epoch 3 | step 0/431 | loss 6.234
+  epoch 3 | step 86/431 | loss 6.021
+  epoch 3 | step 172/431 | loss 6.006
+  epoch 3 | step 258/431 | loss 5.882
+  epoch 3 | step 344/431 | loss 6.002
+  epoch 3 | step 430/431 | loss 6.379
+epoch 3/10 | loss 5.9661 | MRR@20 0.0758 | Recall@20 0.1548 | 663s
+  -> best moi tai epoch 3 (MRR@20=0.0758)
+  epoch 4 | step 0/431 | loss 5.273
+  epoch 4 | step 86/431 | loss 5.186
+  epoch 4 | step 172/431 | loss 5.340
+  epoch 4 | step 258/431 | loss 5.242
+  epoch 4 | step 344/431 | loss 5.184
+  epoch 4 | step 430/431 | loss 5.069
+epoch 4/10 | loss 5.2567 | MRR@20 0.0904 | Recall@20 0.1811 | 664s
+  -> best moi tai epoch 4 (MRR@20=0.0904)
+  epoch 5 | step 0/431 | loss 4.685
+  epoch 5 | step 86/431 | loss 4.623
+  epoch 5 | step 172/431 | loss 4.835
+  epoch 5 | step 258/431 | loss 4.737
+  epoch 5 | step 344/431 | loss 4.649
+  epoch 5 | step 430/431 | loss 4.262
+epoch 5/10 | loss 4.6768 | MRR@20 0.0995 | Recall@20 0.2007 | 666s
+  -> best moi tai epoch 5 (MRR@20=0.0995)
+  epoch 6 | step 0/431 | loss 4.086
+  epoch 6 | step 86/431 | loss 4.290
+  epoch 6 | step 172/431 | loss 3.963
+  epoch 6 | step 258/431 | loss 4.133
+  epoch 6 | step 344/431 | loss 4.148
+  epoch 6 | step 430/431 | loss 3.903
+epoch 6/10 | loss 4.2023 | MRR@20 0.1057 | Recall@20 0.2177 | 674s
+  -> best moi tai epoch 6 (MRR@20=0.1057)
+  epoch 7 | step 0/431 | loss 3.823
+  epoch 7 | step 86/431 | loss 3.685
+  epoch 7 | step 172/431 | loss 3.669
+  epoch 7 | step 258/431 | loss 3.908
+  epoch 7 | step 344/431 | loss 3.895
+  epoch 7 | step 430/431 | loss 3.582
+epoch 7/10 | loss 3.8062 | MRR@20 0.1092 | Recall@20 0.2273 | 667s
+  -> best moi tai epoch 7 (MRR@20=0.1092)
+  epoch 8 | step 0/431 | loss 3.586
+  epoch 8 | step 86/431 | loss 3.613
+  epoch 8 | step 172/431 | loss 3.312
+  epoch 8 | step 258/431 | loss 3.584
+  epoch 8 | step 344/431 | loss 3.630
+  epoch 8 | step 430/431 | loss 3.439
+epoch 8/10 | loss 3.4748 | MRR@20 0.1149 | Recall@20 0.2343 | 668s
+  -> best moi tai epoch 8 (MRR@20=0.1149)
+  epoch 9 | step 0/431 | loss 3.063
+  epoch 9 | step 86/431 | loss 3.114
+  epoch 9 | step 172/431 | loss 3.249
+  epoch 9 | step 258/431 | loss 2.991
+  epoch 9 | step 344/431 | loss 3.223
+  epoch 9 | step 430/431 | loss 3.270
+epoch 9/10 | loss 3.1973 | MRR@20 0.1156 | Recall@20 0.2412 | 666s
+  -> best moi tai epoch 9 (MRR@20=0.1156)
+  epoch 10 | step 0/431 | loss 2.906
+  epoch 10 | step 86/431 | loss 3.124
+  epoch 10 | step 172/431 | loss 2.837
+  epoch 10 | step 258/431 | loss 2.902
+  epoch 10 | step 344/431 | loss 3.157
+  epoch 10 | step 430/431 | loss 2.975
+epoch 10/10 | loss 2.9655 | MRR@20 0.1174 | Recall@20 0.2468 | 663s
+  -> best moi tai epoch 10 (MRR@20=0.1174)
+Xong. Bao cao: reports/gru_training_report.md
