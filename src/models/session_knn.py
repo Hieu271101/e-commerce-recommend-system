@@ -40,7 +40,8 @@ class SessionKNNModel(BaseModel):
         self.S = S
         return self
 
-    def rank(self, context_items, visitor_id=None, k=20):
+    def _aggregate(self, context_items):
+        """Tổng điểm đồng xuất hiện cho các item ứng viên (chưa loại trừ context)."""
         ctx = [int(x) for x in context_items[-self.tail:]]
         idxs, vals = [], []
         for j in ctx:
@@ -52,12 +53,20 @@ class SessionKNNModel(BaseModel):
             idxs.append(row.indices)
             vals.append(row.data)
         if not idxs:
-            return rank_by_popularity(self.popularity_ranking, ctx, k)
+            return None
         all_idx = np.concatenate(idxs)
         all_val = np.concatenate(vals).astype(np.float32)
         uniq, inv = np.unique(all_idx, return_inverse=True)
         acc = np.zeros(len(uniq), dtype=np.float32)
         np.add.at(acc, inv, all_val)
+        return uniq, acc
+
+    def rank(self, context_items, visitor_id=None, k=20):
+        ctx = [int(x) for x in context_items[-self.tail:]]
+        agg = self._aggregate(ctx)
+        if agg is None:
+            return rank_by_popularity(self.popularity_ranking, ctx, k)
+        uniq, acc = agg
         excluded = np.array(list(set(ctx)), dtype=uniq.dtype)
         mask = ~np.isin(uniq, excluded)
         idx, val = uniq[mask], acc[mask]

@@ -285,6 +285,13 @@ npm install axios
 
 **Đầu ra:** `evaluation_report.md`, bảng số liệu, biểu đồ → dùng viết mục 3.5.1–3.5.3 và 2.4. ✔️
 
+**Mở rộng B9.5 — Content-based cho cold-start (đã hoàn thành):**
+- Khảo sát `item_properties` (~900MB, đọc chunked): `categoryid` + giá (`888`) + `available` phủ 93.6% item giữ lại; cold-target có danh mục 85–87%.
+- `src/models/content_knn.py`: gợi ý theo danh mục lá + cha + log giá + trạng thái bán → **Recall@20 = 0.1327 trên test_cold** (các mô hình B5–B8 đều = 0).
+- `src/models/hybrid.py`: α·Session-KNN + (1−α)·Content-KNN, α = 0.5 tune trên val union → test_union Recall@20 = 0.3316 (Session-KNN một mình: 0.3273).
+- Đầu ra: `reports/content_report.md`, `models_artifacts/content_model.pkl`, `content_results.json`. ✔️
+- Lý do làm trước B10: demo (registry + API) sẽ dùng **Hybrid** làm mô hình chính → cần thiết kế xong trước khi viết serving, train lại GRU sau chỉ thay artifact.
+
 ---
 
 ## BƯỚC 10 — XÂY DỰNG HỆ THỐNG MINH HỌA (BACKEND + CACHE + FRONTEND)
