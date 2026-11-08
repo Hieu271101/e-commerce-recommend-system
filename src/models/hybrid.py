@@ -11,7 +11,7 @@ from src.models.base import BaseModel, rank_by_popularity
 class HybridModel(BaseModel):
     name = "Hybrid"
 
-    def __init__(self, session_model, content_model, alpha=0.7):
+    def __init__(self, session_model, content_model, alpha=0.5):
         self.session_model = session_model
         self.content_model = content_model
         self.alpha = alpha  # trọng số session; 1-alpha cho content
